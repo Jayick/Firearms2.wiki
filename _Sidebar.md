@@ -1,0 +1,18 @@
+**Wiki**
+
+**Main links**
+* [Home](https://github.com/Jayick/Firearms2/wiki)
+* [Overview](https://github.com/Jayick/Firearms2/wiki/Overview)
+* [Help and Troubleshooting](https://github.com/Jayick/Firearms2/wiki/Help-and-Troubleshooting)
+
+**Information and Guides**
+* [](https://github.com/Jayick/Firearms2/wiki/How-Crafting-and-Blueprints-work)
+
+**Items**
+* [Guns](https://github.com/Jayick/Firearms2/wiki/Guns)
+* [Ammo](https://github.com/Jayick/Firearms2/wiki/Ammo)
+* [Mods](https://github.com/Jayick/Firearms2/wiki/Mods)
+* [Workbenches](https://github.com/Jayick/Firearms2/wiki/Workbenches)
+* [Storage and Targets](https://github.com/Jayick/Firearms2/wiki/Storage-and-Targets)
+* [Crafting Parts](https://github.com/Jayick/Firearms2/wiki/Crafting-Parts)
+* [Blueprints and Schematics](https://github.com/Jayick/Firearms2/wiki/Blueprints-and-Schematics)
