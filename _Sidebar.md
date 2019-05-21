@@ -6,7 +6,7 @@
 * [Help and Troubleshooting](https://github.com/Jayick/Firearms2/wiki/Help-and-Troubleshooting)
 
 **Information and Guides**
-* [](https://github.com/Jayick/Firearms2/wiki/How-Crafting-and-Blueprints-work)
+* [How Crafting and Blueprints Work](https://github.com/Jayick/Firearms2/wiki/How-Crafting-and-Blueprints-work)
 
 **Items**
 * [Guns](https://github.com/Jayick/Firearms2/wiki/Guns)
