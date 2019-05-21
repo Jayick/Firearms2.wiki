@@ -1,0 +1,7 @@
+Scopes:
+
+Attachments:
+
+Magazine:
+
+Special:
