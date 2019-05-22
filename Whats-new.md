@@ -14,6 +14,7 @@ Whole new way to craft and learn your favorite guns! No need to spend points on 
 ***
 ## [New Modifications](https://github.com/Jayick/Firearms2/wiki/Mods)
 ![](https://i.imgur.com/IVgpuj1.jpg)
+![](https://i.imgur.com/0aVlg3B.jpg)
 ### Physical Attachments
 **Laser Side:**
 
