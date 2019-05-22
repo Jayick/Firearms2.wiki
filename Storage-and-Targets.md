@@ -19,11 +19,15 @@ ___________________
 ### Ammo Case
 ![](https://i.imgur.com/6uIAXvK.png)
 
+![](https://i.imgur.com/ia48Hv7.png)
+
 Small Storage container, perfect for ammunition!
 ___________________
 
-### Wooden Box
+### War Torn Box
 ![](https://i.imgur.com/jzy6DtZ.png)
+
+![](https://i.imgur.com/wVKKCZt.png)
 
 Small Storage Container, suitable for explosive ordinance.
 ___________________
@@ -31,11 +35,15 @@ ___________________
 ### Gun Case
 ![](https://i.imgur.com/yT85eyv.png)
 
+![](https://i.imgur.com/EXQTT0F.png)
+
 Small Storage Container, perfect for storing guns!
 ___________________
 
-### SciFi Crate
+### Nuclear Gun Safe
 ![](https://i.imgur.com/0mMgIgf.png)
+
+![](https://i.imgur.com/4anZLo4.png)
 
 Strongest storage in the game. Very large inventory space.
 ___________________
