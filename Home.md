@@ -1,6 +1,5 @@
 #                                                 FIREARMS 2 WIKI
 ![Banner](https://i.imgur.com/joKbBIf.png)
-![](https://i.imgur.com/msc2ZbV.jpg)
 
 
 **Main links**
