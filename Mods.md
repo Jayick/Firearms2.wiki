@@ -1,6 +1,8 @@
 # Firearms Modifications
 
 ## Scopes
+Scopes are all custom made, custom adjusted for each gun. They come in varying types, depending on your preferred lens! Red, Green and Blue sight color variance for the DOT, ACOG, and HOLO scopes. ACOG also comes in a x2 version as well. And DOT is native 1.2x zoom (slight magnification). 
+![](https://i.imgur.com/0aVlg3B.jpg)
 ### Dots 
 ____________________________________________
 
