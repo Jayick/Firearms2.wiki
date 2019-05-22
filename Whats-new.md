@@ -2,7 +2,9 @@
 
 ## [New guns](https://github.com/Jayick/Firearms2/wiki/Guns)
 Laser Rifle, Flame Thrower, AA12, loads of guns reskinned, resighted for scopes, and more!
+
 ![](https://i.imgur.com/Q2U8fQq.png) ![](https://i.imgur.com/cL3Plzv.png) ![](https://i.imgur.com/4IA2eiW.png)
+
 ![](https://i.imgur.com/gxXzmTI.jpg)
 ![](https://i.imgur.com/JsUD1nn.jpg)
 ***
@@ -86,8 +88,9 @@ Increases block damage to bullets by a vast amount. Lowers entity damage. This m
 ***
 
 ## Whole new UI for Workbenches and Modification Assembly
-* Firearms Workbench ![](https://i.imgur.com/w34CCDZ.png) ![](https://i.imgur.com/dLOJejl.jpg)
-* Ammunition Workbench ![](https://i.imgur.com/RnBjdzo.png) ![](https://i.imgur.com/pj2WUsg.jpg)
-* Research Table ![](https://i.imgur.com/0zGetZ0.png) ![](https://i.imgur.com/537pncV.jpg)
-* Modification and Parts Workbench ![](https://i.imgur.com/O94XbDA.png) ![](https://i.imgur.com/XUWZleW.jpg)
-
+* **Weapons Attachments** UI ![](https://i.imgur.com/AKAkZ1q.jpg) 
+***
+* **Firearms Workbench** ![](https://i.imgur.com/w34CCDZ.png) ![](https://i.imgur.com/dLOJejl.jpg)
+* **Ammunition Workbench** ![](https://i.imgur.com/RnBjdzo.png) ![](https://i.imgur.com/pj2WUsg.jpg)
+* **Research Table** ![](https://i.imgur.com/0zGetZ0.png) ![](https://i.imgur.com/537pncV.jpg)
+* **Modification and Parts Workbench** ![](https://i.imgur.com/O94XbDA.png) ![](https://i.imgur.com/XUWZleW.jpg)
