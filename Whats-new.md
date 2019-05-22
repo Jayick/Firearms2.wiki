@@ -1,16 +1,16 @@
 # Whats new?
 
-## New guns
+## [New guns](https://github.com/Jayick/Firearms2/wiki/Guns)
 Laser Rifle, Flame Thrower, AA12, loads of guns reskinned, resighted for scopes, and more!
 ![](https://i.imgur.com/Q2U8fQq.png) ![](https://i.imgur.com/cL3Plzv.png) ![](https://i.imgur.com/4IA2eiW.png)
 ![](https://i.imgur.com/gxXzmTI.jpg)
 ![](https://i.imgur.com/JsUD1nn.jpg)
 ***
-## New crafting system
+## [New crafting system](https://github.com/Jayick/Firearms2/wiki/How-Crafting-and-Blueprints-work)
 Whole new way to craft and learn your favorite guns! No need to spend points on progression anymore!
 ![](https://i.imgur.com/GG2ZYOq.jpg)
 ***
-## New Modifications
+## [New Modifications](https://github.com/Jayick/Firearms2/wiki/Mods)
 ![](https://i.imgur.com/IVgpuj1.jpg)
 ### Physical Attachments
 **Laser Side:**
