@@ -2,6 +2,7 @@
 
 **Main links**
 * [Home](https://github.com/Jayick/Firearms2/wiki)
+* [Whats new?](https://github.com/Jayick/Firearms2/wiki/Whats-new)
 * [Overview](https://github.com/Jayick/Firearms2/wiki/Overview)
 * [Help and Troubleshooting](https://github.com/Jayick/Firearms2/wiki/Help-and-Troubleshooting)
 
