@@ -11,6 +11,20 @@ Help and Troubleshooting
 `2018-12-28T22:36:15 2.709 INF [MODS] Loaded Mod: Firearms (2.0)`
 
 --------------------------------------------------------------------------------------------------------------------------
+# Updating Existing Worlds with old versions of Firearms: 
+
+
+It is entirely possible to play your OLD WORLD. The only thing you will lose, is your players current level and skills. Now, important steps if you are going to UPDATE the old Firearms Modlet:
+- Remove ALL Firearms related assets (guns, ammo, targets) from your world. Despawn them, do not just put them in a chest.
+- Remove all belongings to your character, put them in a secure place in your home
+- Remove the old Firearms Modlet, place new one in your Mods folder
+- Load back into the game. You will most likely be a fresh spawn out in the wild. No worries. Hit F1. Type 
+- giveselfxp 10000
+- hit enter.
+
+This will give you 1 level. Each level is roughly 10-20% more xp (not sure on exact values) then the one before it. So level 2, would be around 22,000, rather then 20,000. Adjust accordingly to regain your old levels back. 
+
+----------------------------------------------------------------------------------------------------------------------------------------
 
 ## For more information, or general help:
 - [Youtube](https://www.youtube.com/channel/UCsmHsTmsfrhFUnhSknv7Trw?view_as=subscriber)
