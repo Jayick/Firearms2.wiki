@@ -1,4 +1,4 @@
-#Help and Troubleshooting
+# Help and Troubleshooting
 ## How to install
  
 - Navagate to your 7 Days to Die Directory (default: C:/ProgramFiles86/Steam/Steamapps/Common/7DaystoDie)
