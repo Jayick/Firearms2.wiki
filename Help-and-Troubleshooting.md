@@ -30,3 +30,10 @@ This will give you 1 level. Each level is roughly 10-20% more xp (not sure on ex
 - [Discord](https://discord.gg/NEBg7r7)
 - [Youtube](https://www.youtube.com/channel/UCsmHsTmsfrhFUnhSknv7Trw?view_as=subscriber)
 - [Steam](https://steamcommunity.com/id/Jayick/)
+
+## Known bugs:
+
+- Animations run off a bool call (not using scripting). They are all on timers. Sometimes, skills such as faster reloads, might make the animation go fast or slow in accordance with hand movement. I attuned the speeds based on the guns "unlock" level. Finding a M98 early game, might show a slower animation. This will fix itself as you get near the appropriate level
+- Audio might be too high, or too low. Currently in the process of adjusting levels. Feedback would be amazing. I am hard of hearing myself, too many guns IRL :P Nothing legally disabling me. Just god awful range in volume/pitch.
+- AR15 has crappy scopes. Need to break the model apart in 3ds. Will be patched eventually
+- Explosive Ammo has no physical graphical effect
