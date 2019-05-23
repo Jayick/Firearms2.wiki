@@ -1,5 +1,5 @@
-Help and Troubleshooting
-# How to install
+#Help and Troubleshooting
+## How to install
  
 - Navagate to your 7 Days to Die Directory (default: C:/ProgramFiles86/Steam/Steamapps/Common/7DaystoDie)
 - Right click anywhere in your MAIN directory (not Data/Configs, not 7DaysToDie_Data), and create New Folder 
@@ -11,7 +11,7 @@ Help and Troubleshooting
 `2018-12-28T22:36:15 2.709 INF [MODS] Loaded Mod: Firearms (2.0)`
 
 --------------------------------------------------------------------------------------------------------------------------
-# Updating Existing Worlds with old versions of Firearms: 
+## Updating Existing Worlds with old versions of Firearms: 
 
 
 It is entirely possible to play your OLD WORLD. The only thing you will lose, is your players current level and skills. Now, important steps if you are going to UPDATE the old Firearms Modlet:
@@ -26,7 +26,7 @@ This will give you 1 level. Each level is roughly 10-20% more xp (not sure on ex
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
-# For more information, or general help:
+## For more information, or general help:
 - [Discord](https://discord.gg/NEBg7r7)
 - [Youtube](https://www.youtube.com/channel/UCsmHsTmsfrhFUnhSknv7Trw?view_as=subscriber)
 - [Steam](https://steamcommunity.com/id/Jayick/)
