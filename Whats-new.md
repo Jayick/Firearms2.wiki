@@ -88,9 +88,10 @@ Increases block damage to bullets by a vast amount. Lowers entity damage. This m
 ![](https://i.imgur.com/lA9oGxc.jpg)
 ***
 
-## Whole new UI for Workbenches and Modification Assembly
-* **Weapons Attachments** UI ![](https://i.imgur.com/AKAkZ1q.jpg) 
+## [Whole new UI for Workbenches and Modification Assembly](https://github.com/Jayick/Firearms2/wiki/Workbenches)
+* **[Weapons Attachments](https://github.com/Jayick/Firearms2/wiki/Mods)** UI ![](https://i.imgur.com/AKAkZ1q.jpg) 
 ***
+**Items**
 * **Firearms Workbench** ![](https://i.imgur.com/w34CCDZ.png) ![](https://i.imgur.com/dLOJejl.jpg)
 * **Ammunition Workbench** ![](https://i.imgur.com/RnBjdzo.png) ![](https://i.imgur.com/pj2WUsg.jpg)
 * **Research Table** ![](https://i.imgur.com/0zGetZ0.png) ![](https://i.imgur.com/537pncV.jpg)
