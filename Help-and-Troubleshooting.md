@@ -1,5 +1,5 @@
 Help and Troubleshooting
-## How to install
+# How to install
  
 - Navagate to your 7 Days to Die Directory (default: C:/ProgramFiles86/Steam/Steamapps/Common/7DaystoDie)
 - Right click anywhere in your MAIN directory (not Data/Configs, not 7DaysToDie_Data), and create New Folder 
@@ -26,7 +26,7 @@ This will give you 1 level. Each level is roughly 10-20% more xp (not sure on ex
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
-## For more information, or general help:
+# For more information, or general help:
+- [Discord](https://discord.gg/NEBg7r7)
 - [Youtube](https://www.youtube.com/channel/UCsmHsTmsfrhFUnhSknv7Trw?view_as=subscriber)
 - [Steam](https://steamcommunity.com/id/Jayick/)
-- [Discord](https://discord.gg/NEBg7r7)
