@@ -1,4 +1,4 @@
-
+Phoned in copy-paste for this part because I'm tired :( Will update later
 ## Animations: 
 
 All guns have atleast a casing ejection animations when shooting. Most are fully animated, reloads and all.
